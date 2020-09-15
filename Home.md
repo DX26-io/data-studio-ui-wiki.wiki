@@ -3,5 +3,4 @@ Data Studio UI is an angular 10.x application that connects to Data Studio Gatew
 
 ## Angular application
 1. Modules
-2. Components
-3. Routes  
+2. Routes  
