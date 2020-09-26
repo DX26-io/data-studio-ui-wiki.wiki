@@ -7,3 +7,4 @@ Data Studio UI is an angular 10.x application that connects to Data Studio Gatew
 
 ## Design Specification
 1. [Colors](https://github.com/DX26-io/data-studio-ui-wiki/wiki/Colors)
+2. [Fonts](https://github.com/DX26-io/data-studio-ui-wiki/wiki/Fonts)
