@@ -1,4 +1,16 @@
-# Colors
-* Primary color - #017374
-* Primary dark - #005457
+## Core colors
+* primary - #017374 
+* primary-dark - #005457
+* body - #EFEFEF
 
+## Font colors
+* font-primary - rgba(0, 0, 0, 0.6) All the content text in the application should use this color
+* font-information - #017374 
+* font-danger - #B00020
+
+## Border colors
+* border - rgba(0, 0, 0, 0.3)
+
+## Icons colors
+* icon - rgba(0, 0, 0, 0.6)
+* icon-active - #005457
