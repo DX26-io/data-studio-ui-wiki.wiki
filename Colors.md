@@ -1,4 +1,4 @@
 # Colors
-* Primary color - #007079
-* Primary dark - #00545b
+* Primary color - #017374
+* Primary dark - #005457
 
