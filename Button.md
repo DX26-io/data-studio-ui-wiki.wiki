@@ -19,6 +19,6 @@ All the buttons should follow material design specification with the following c
 * color - rgba(0, 0, 0, 0.54)
 * hover background - rgba(0, 0, 0, 0.54)
 * hover color - white
-* border - 0.2rem
+* border - 2px 
 * border-color - rgba(0, 0, 0, 0.54)
 
