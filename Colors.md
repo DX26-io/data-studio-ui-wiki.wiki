@@ -10,8 +10,8 @@
 * font-danger - #B00020
 
 ## Border colors
-* border - rgba(0, 0, 0, 0.3)
+* border - rgba(0, 0, 0, 0.12)
 
 ## Icons colors
-* icon - rgba(0, 0, 0, 0.6)
+* icon - rgba(0, 0, 0, 0.54)
 * icon-active - #005457
