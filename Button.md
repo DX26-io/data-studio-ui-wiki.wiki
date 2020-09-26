@@ -13,7 +13,6 @@ All the buttons should follow material design specification with the following c
 * hover - $primary-dark
 
 
-
 ## Button basic
 * background - Transparent
 * color - rgba(0, 0, 0, 0.54)
