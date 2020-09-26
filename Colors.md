@@ -4,7 +4,8 @@
 * body - #EFEFEF
 
 ## Font colors
-* font-primary - rgba(0, 0, 0, 0.6) All the content text in the application should use this color
+* font-primary - rgba(0, 0, 0, 0.87) All the content text in the application should use this color
+* font-light - rgba(0, 0, 0, 0.54)
 * font-information - #017374 
 * font-danger - #B00020
 
