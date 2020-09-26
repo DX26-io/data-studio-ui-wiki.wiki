@@ -12,6 +12,6 @@
 ## Border colors
 * border - rgba(0, 0, 0, 0.12)
 
-## Icons colors
+## Icon colors
 * icon - rgba(0, 0, 0, 0.54)
 * icon-active - #005457
