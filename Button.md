@@ -12,6 +12,7 @@ All the buttons should follow material design specification with the following c
 * color - white
 * hover - $primary-dark
 
+[[images/components/button/primary-button.png]]
 
 ## Button basic
 * background - Transparent
@@ -20,4 +21,6 @@ All the buttons should follow material design specification with the following c
 * hover color - white
 * border - 2px 
 * border-color - rgba(0, 0, 0, 0.54)
+
+[[images/components/button/basic-button.png]]
 
