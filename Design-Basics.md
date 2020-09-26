@@ -4,3 +4,6 @@
 
 ## Elevations
 Elevations on the components should be disabled unless its used in the designs.
+
+## Ripples
+Disable ripples globally for angular material
