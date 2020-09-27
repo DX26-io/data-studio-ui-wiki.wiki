@@ -15,3 +15,4 @@
 ## Icon colors
 * icon - rgba(0, 0, 0, 0.54)
 * icon-active - #005457
+* icon-inactive - rgba(0, 0, 0, 0.12)
