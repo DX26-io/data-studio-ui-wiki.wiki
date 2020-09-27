@@ -24,3 +24,13 @@ All the buttons should follow material design specification with the following c
 
 [[images/components/button/basic-button.png]]
 
+## Button warn
+* background - Transparent
+* color - #B00020
+* hover background - #B00020
+* hover color - white
+* border - 2px 
+* border-color - #B00020
+
+[[images/components/button/warn-button.png]]
+
