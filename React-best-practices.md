@@ -4,10 +4,10 @@
 
 ***
 
-2. Use redux dispatch action for higher order component which communicates to back end apis
-3. Never update state directly(avoid using setState when using redux for state management). Use redux actions to update the states
+2. Use redux dispatch action for higher order component which communicates to back end apis - **Review**
+3. Never update state directly(avoid using setState when using redux for state management). Use redux actions to update the states - **Review**
 
-* Always use local state and use redux only when necessary or when you want to manage state across the application 
+* Always use local state and use redux only when necessary or when you want to manage state across the application - **Review**
 ***
 
 4. Use only SCSS and always keep styles in separate file in a same folder of component unless if it is a global style.
