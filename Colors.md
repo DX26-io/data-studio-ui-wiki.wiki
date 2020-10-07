@@ -1,18 +1,14 @@
 ## Core colors
 * primary - #017374 
 * primary-dark - #005457
-* body - #EFEFEF
+* body - rgb(245, 245, 245);
 
 ## Font colors
-* font-primary - rgba(0, 0, 0, 0.87) All the content text in the application should use this color
-* font-light - rgba(0, 0, 0, 0.54) All the secondary text should use this color for example description under title
+* font-primary - rgb(75, 75, 75) All the content text in the application should use this color
+* font-light - rgb(112, 112, 112); All the secondary text should use this color for example description under title
 * font-information - #017374 
-* font-danger - #B00020
+* font-danger - rgb(201, 37, 45);
 
 ## Border colors
 * border - rgba(0, 0, 0, 0.12)
 
-## Icon colors
-* icon - rgba(0, 0, 0, 0.54)
-* icon-active - #005457
-* icon-inactive - rgba(0, 0, 0, 0.12)
