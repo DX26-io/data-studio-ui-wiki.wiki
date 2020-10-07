@@ -1,0 +1,19 @@
+## Rule to be followed 
+
+1. Always create reusable components such as table,menu. check if any html/js which can be reused,create component in such cases
+
+***
+
+2. Use redux dispatch action for higher order component which communicates to back end apis
+3. Never update state directly(avoid using setState when using redux for state management). Use redux actions to update the states
+
+* Always use local state and use redux only when necessary or when you want to manage state across the application 
+***
+
+4. Use only SCSS and always keep styles in separate file in a same folder of component unless if it is a global style.
+6. Component should not go beyond 100 lines.
+7. Always use i18n for texts and labels and manage component/module files under `src/main/webapp/i18n`
+8. Before adding new libraries please have a discussion with team.
+9. Always keep the dependencies lean and never use obsolete dependencies.
+10. Use icons from spectrum refer to [iconography](https://github.com/DX26-io/data-studio-ui-wiki/wiki/Iconography)
+11. Always write unit test cases for components 
