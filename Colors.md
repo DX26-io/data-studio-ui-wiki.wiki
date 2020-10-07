@@ -10,5 +10,5 @@
 * font-danger - rgb(201, 37, 45);
 
 ## Border colors
-* border - rgba(0, 0, 0, 0.12)
+* border - rgb(234, 234, 234);
 
