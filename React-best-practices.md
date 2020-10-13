@@ -10,4 +10,5 @@
 8. Before adding new libraries please have a discussion with team.
 9. Always keep the dependencies lean and never use obsolete dependencies.
 10. Use icons from spectrum refer to [iconography](https://github.com/DX26-io/data-studio-ui-wiki/wiki/Iconography). if icons are not found in provided link then use svg,convert svg in symbols and add them in index.html
-11. Always write unit test cases for each component 
+11. use react custom hooks to reuse the business logic rather than creating new component.
+12. Always write unit test cases for each component.
