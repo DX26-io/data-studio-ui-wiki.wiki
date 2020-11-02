@@ -7,7 +7,6 @@
 * Use icons from spectrum refer to [iconography](https://github.com/DX26-io/data-studio-ui-wiki/wiki/Iconography). if icons are not found in provided link then use svg,convert svg in symbols and add them in index.html
 
 ## Clean code practices
-* Component file name should be pascal case
 * Functional component should be pascal case
 * Handler functions should always have `handler` prefix and function name should be in camel case.
 * For every push make sure you run `npm prettier:format` which make the code prettier (changing the ' to ", fixing the spacings etc.)
@@ -34,3 +33,7 @@
 ## Testing
 * Always write unit test cases for each component.
 * Use enzyme to write the test cases with less boilerplate code
+
+## Branching Strategy
+* Feature branches: Please prefix them with `feature/`
+* Bug branch: Please prefix them with `bug/`
