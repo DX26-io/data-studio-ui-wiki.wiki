@@ -6,6 +6,10 @@
 * Always keep the dependencies lean and never use obsolete dependencies.
 * Use icons from spectrum refer to [iconography](https://github.com/DX26-io/data-studio-ui-wiki/wiki/Iconography). if icons are not found in provided link then use svg,convert svg in symbols and add them in index.html
 
+## Branching strategy
+* Feature branches: Please prefix them with `feature/`
+* Bug branch: Please prefix them with `bug/`
+
 ## Clean code practices
 * Functional component should be pascal case
 * Handler functions should always have `handler` prefix and function name should be in camel case.
@@ -33,7 +37,3 @@
 ## Testing
 * Always write unit test cases for each component.
 * Use enzyme to write the test cases with less boilerplate code
-
-## Branching Strategy
-* Feature branches: Please prefix them with `feature/`
-* Bug branch: Please prefix them with `bug/`
